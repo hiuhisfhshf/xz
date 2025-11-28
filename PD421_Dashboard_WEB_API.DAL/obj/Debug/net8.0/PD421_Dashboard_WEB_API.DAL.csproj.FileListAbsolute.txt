@@ -1,0 +1,15 @@
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\bin\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.deps.json
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\bin\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.runtimeconfig.json
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\bin\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.dll
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\bin\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.pdb
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.csproj.AssemblyReference.cache
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.AssemblyInfoInputs.cache
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.AssemblyInfo.cs
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.csproj.CoreCompileInputs.cache
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.sourcelink.json
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.dll
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\refint\PD421_Dashboard_WEB_API.DAL.dll
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.pdb
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\PD421_Dashboard_WEB_API.DAL.genruntimeconfig.cache
+C:\Users\stepa\Downloads\PD421_Dashboard_WEB_API-master (4)\PD421_Dashboard_WEB_API-master\back\PD421_Dashboard_WEB_API.DAL\obj\Debug\net8.0\ref\PD421_Dashboard_WEB_API.DAL.dll

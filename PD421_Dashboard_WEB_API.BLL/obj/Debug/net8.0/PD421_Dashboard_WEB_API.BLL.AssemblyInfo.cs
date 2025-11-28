@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PD421_Dashboard_WEB_API.BLL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76da8a075bca5e3713c5671b618032cd0d690358")]
 [assembly: System.Reflection.AssemblyProductAttribute("PD421_Dashboard_WEB_API.BLL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PD421_Dashboard_WEB_API.BLL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
